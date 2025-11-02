@@ -1,0 +1,25 @@
+name = "quizerworld"
+type = "webpack"
+account_id = ""
+workers_dev = true
+route = ""
+zone_id = ""
+compatibility_date = "2023-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[build]
+command = "npm run build"
+output_directory = ".next"
+
+[site]
+bucket = "."
+entry-point = "."
+
+[env.production]
+vars = { NODE_ENV = "production" }
+
+# Uncomment if you're using Cloudflare D1 or other Cloudflare services
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "quizerworld-db"
+# database_id = "your-database-id"
